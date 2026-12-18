@@ -13,11 +13,15 @@ Analista de Inteligência de Negócios apaixonada por transformar dados em decis
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" height="40" alt="SQL Server"/>
- <img src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Power BI.svg" width="40" height="40" alt="Power BI"/>
+  <img src="https://github.com/gui-bus/TechIcons/blob/main/Dark/Power BI.svg" width="40" height="40" alt="Power BI"/>
 </p>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDhyb2UwMG00dTJtY2RlZHVqY2VtY2J6cjB0Nmx6dHh1eGdydWZ5biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT5LMHxhOfscxPfIfm/giphy.gif" alt="Snake animation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake.svg">
+  </picture>
 </div>
   
 
