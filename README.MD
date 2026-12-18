@@ -24,8 +24,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="40" height="40" alt="SQL Server"/>
-  <img src="https://cdn.simpleicons.org/powerbi/F2C811" width="40" height="40" alt="Power BI"/>
-
+  <img src="https://skillicons.dev/icons?i=powerbi" width="40" height="40" alt="Power BI"/>
 </p>
 
 <div align="center">
