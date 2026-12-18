@@ -4,7 +4,7 @@
 Analista de Inteligência de Negócios apaixonada por transformar dados em decisões.
 
 - 🔭 Atualmente focada em **Power BI**, **SQL** e **Análise de Dados**
-- 🌱 Aprendendo desenvolvimento web (HTML, CSS e JavaScript)
+- 🌱 Desenvolvedora web (HTML, CSS e JavaScript)
 - 📫 Contato: gabrielaeusa@gmail.com
 - 🌐 [Site](https://novaestrategiagr.com.br) · [LinkedIn](https://www.linkedin.com/in/gabrielafcustodio/)
 
