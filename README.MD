@@ -18,9 +18,9 @@ Analista de Inteligência de Negócios apaixonada por transformar dados em decis
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/Gabrielafcustodio/Gabrielafcustodio/output/github-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabieusa/gabieusa/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabieusa/gabieusa/output/github-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/gabieusa/gabieusa/output/github-snake.svg">
   </picture>
 </div>
   
